@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1277-count-square-submatrices-with-all-ones](https://github.com/princesingour2907-cmd/Leetcode/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1289-minimum-falling-path-sum-ii](https://github.com/princesingour2907-cmd/Leetcode/tree/master/1289-minimum-falling-path-sum-ii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/princesingour2907-cmd/Leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1992-find-all-groups-of-farmland](https://github.com/princesingour2907-cmd/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/princesingour2907-cmd/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2786-visit-array-positions-to-maximize-score](https://github.com/princesingour2907-cmd/Leetcode/tree/master/2786-visit-array-positions-to-maximize-score) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/princesingour2907-cmd/Leetcode/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/princesingour2907-cmd/Leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/princesingour2907-cmd/Leetcode/tree/master/0112-path-sum) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/princesingour2907-cmd/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
+| [1992-find-all-groups-of-farmland](https://github.com/princesingour2907-cmd/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
@@ -181,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0931-minimum-falling-path-sum](https://github.com/princesingour2907-cmd/Leetcode/tree/master/0931-minimum-falling-path-sum) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/princesingour2907-cmd/Leetcode/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1289-minimum-falling-path-sum-ii](https://github.com/princesingour2907-cmd/Leetcode/tree/master/1289-minimum-falling-path-sum-ii) |
+| [1992-find-all-groups-of-farmland](https://github.com/princesingour2907-cmd/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/princesingour2907-cmd/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Sorting
 |  |
@@ -235,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/princesingour2907-cmd/Leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/princesingour2907-cmd/Leetcode/tree/master/0112-path-sum) |
 | [0322-coin-change](https://github.com/princesingour2907-cmd/Leetcode/tree/master/0322-coin-change) |
+| [1992-find-all-groups-of-farmland](https://github.com/princesingour2907-cmd/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Complete Knapsack
 |  |
 | ------- |
